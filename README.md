@@ -1,4 +1,4 @@
-# TerraShield AI
+# TerraShield 
 ### Satellite-Based Environmental Risk Intelligence & Wildfire Monitoring
 
 TerraShield AI is an environmental intelligence system that combines machine learning, anomaly detection, geospatial analytics, and real satellite fire observations to investigate wildfire risk and environmental threats.
